@@ -13,7 +13,7 @@ Welcome to the SOPs wiki!
 
 Samples should be labeled with:
 
-<Project Leader Initials>.<Project name/acronym>.<Sample ID>
+\<Project Leader Initials\>.\<Project name/acronym\>.\<Sample ID\>
 
 Example:
 
