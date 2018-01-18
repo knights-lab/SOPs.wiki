@@ -7,6 +7,20 @@ Welcome to the SOPs wiki!
 
 ### Full-genome
 
+# Data processing
+
+## Preprocessing/SHI7
+### 16S
+### Single-end shotgun
+### Paired-end shotgun
+
+
+## Mapping to databases
+### Database Locations
+### 16S
+### Capitalist etc.
+### Embalmulate/post-processing
+### SHOGUN
 
 
 # Sample labeling schema
@@ -19,5 +33,4 @@ Example:
 
 DBK.MAGIC.magic001
 
-##
 
